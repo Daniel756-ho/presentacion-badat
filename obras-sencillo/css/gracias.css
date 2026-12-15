@@ -1,0 +1,60 @@
+/* ===== CSS 2: página de gracias ===== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #2e7d5b;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.tarjeta {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 40px 30px;
+    border-radius: 12px;
+    max-width: 400px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.icono {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 15px;
+    background-color: #2e7d5b;
+    color: #ffffff;
+    font-size: 40px;
+    line-height: 70px;
+    border-radius: 50%;
+}
+
+h1 {
+    color: #2e7d5b;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #555555;
+    margin-bottom: 25px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #2e7d5b;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.boton:hover {
+    background-color: #1f5a41;
+}

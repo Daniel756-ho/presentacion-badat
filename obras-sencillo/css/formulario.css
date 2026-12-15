@@ -1,0 +1,94 @@
+/* ===== CSS 1: formulario ===== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #f3ece1;
+    padding: 30px 15px;
+}
+
+.contenedor {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-top: 6px solid #8b5a2b;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+    color: #5c3a1a;
+    text-align: center;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #777777;
+    margin: 5px 0 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 12px;
+    margin-bottom: 4px;
+    font-weight: bold;
+    color: #333333;
+}
+
+input,
+select {
+    padding: 9px;
+    border: 1px solid #bbbbbb;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+input:focus,
+select:focus {
+    border-color: #8b5a2b;
+    outline: none;
+}
+
+fieldset {
+    margin-top: 12px;
+    padding: 10px;
+    border: 1px solid #bbbbbb;
+    border-radius: 5px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 5px;
+}
+
+.opcion {
+    display: block;
+    font-weight: normal;
+    margin: 4px 0;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #8b5a2b;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5c3a1a;
+}

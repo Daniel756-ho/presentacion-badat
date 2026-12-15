@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nueva obra - bdmuseo</title>
+    <!-- CSS 1: estilos del formulario -->
+    <link rel="stylesheet" href="css/formulario.css">
+</head>
+<body>
+
+    <main class="contenedor">
+        <h1>Registrar obra</h1>
+        <p class="subtitulo">Tabla <strong>obras</strong> de la base de datos bdmuseo</p>
+
+        <!-- Al pulsar Enviar se va a gracias.html -->
+        <form action="gracias.html" method="get">
+
+            <label for="codobra">Código de obra</label>
+            <input type="number" id="codobra" name="codobra" min="1" required>
+
+            <label for="nombreobra">Nombre de la obra</label>
+            <input type="text" id="nombreobra" name="nombreobra" maxlength="100" required>
+
+            <label for="codartista">Artista</label>
+            <select id="codartista" name="codartista" required>
+                <option value="">-- Elige un artista --</option>
+                <option value="1">Diego Velázquez</option>
+                <option value="2">Francisco de Goya</option>
+                <option value="3">Pablo Picasso</option>
+                <option value="4">Salvador Dalí</option>
+            </select>
+
+            <label for="codtipo">Tipo de obra</label>
+            <select id="codtipo" name="codtipo" required>
+                <option value="">-- Elige un tipo --</option>
+                <option value="1">Pintura</option>
+                <option value="2">Escultura</option>
+                <option value="3">Grabado</option>
+            </select>
+
+            <label for="codestilo">Estilo</label>
+            <select id="codestilo" name="codestilo" required>
+                <option value="">-- Elige un estilo --</option>
+                <option value="1">Barroco</option>
+                <option value="2">Romanticismo</option>
+                <option value="3">Cubismo</option>
+                <option value="4">Surrealismo</option>
+            </select>
+
+            <label for="codsala">Sala</label>
+            <select id="codsala" name="codsala" required>
+                <option value="">-- Elige una sala --</option>
+                <option value="1">Sala 1</option>
+                <option value="2">Sala 2</option>
+                <option value="3">Sala 3</option>
+            </select>
+
+            <label for="valoracion">Valoración (€)</label>
+            <input type="number" id="valoracion" name="valoracion" min="0" step="0.01" required>
+
+            <label for="nrestauraciones">Número de restauraciones</label>
+            <input type="number" id="nrestauraciones" name="nrestauraciones" min="0" max="255" value="0" required>
+
+            <fieldset>
+                <legend>Estado</legend>
+                <label class="opcion"><input type="checkbox" name="estado" value="expuesta"> Expuesta</label>
+                <label class="opcion"><input type="checkbox" name="estado" value="almacenada"> Almacenada</label>
+                <label class="opcion"><input type="checkbox" name="estado" value="restauracion"> En restauración</label>
+            </fieldset>
+
+            <label for="fecadquisicion">Fecha de adquisición</label>
+            <input type="date" id="fecadquisicion" name="fecadquisicion" required>
+
+            <label for="sigrevision">Siguiente revisión</label>
+            <input type="date" id="sigrevision" name="sigrevision">
+
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+
+</body>
+</html>
